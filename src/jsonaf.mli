@@ -59,7 +59,7 @@ module Parser : sig
   val run_many : string -> (t list, string) Result.t
 end
 
-module Serializer : sig @@ portable
+module Serializer : sig
   val serialize : t -> Faraday.t -> unit
   val run : t -> string
 end
